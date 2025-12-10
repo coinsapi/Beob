@@ -1,0 +1,5 @@
+name: Beob
+version: '0.1'
+main: dev.calisto.beob.Beob
+api-version: '1.21'
+authors: [ coinsapi ]
