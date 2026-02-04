@@ -1,0 +1,9 @@
+teams:
+  red:
+    spawn: {}
+    bed: {}
+    shop: {}
+  blue:
+    spawn: {}
+    bed: {}
+    shop: {}
