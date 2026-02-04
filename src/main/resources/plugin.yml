@@ -3,3 +3,16 @@ version: '0.1'
 main: dev.calisto.beob.Beob
 api-version: '1.21'
 authors: [ coinsapi ]
+commands:
+  bw:
+    description: BedWars commands
+permissions:
+  beob.start:
+    description: Startet ein BedWars Spiel
+    default: op
+  beob.stop:
+    description: Beendet ein BedWars Spiel
+    default: op
+  beob.reload:
+    description: Lädt die BedWars Konfiguration neu
+    default: op

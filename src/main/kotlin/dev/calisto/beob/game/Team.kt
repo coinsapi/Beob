@@ -10,8 +10,10 @@ data class Team(
     val color: ChatColor,
     val teamColor: Color,
     val bedMaterial: Material,
+    val woolMaterial: Material,
     val spawnLocation: Location,
     val bedLocation: Location,
+    val shopLocation: Location,
     var isBedBroken: Boolean = false
 ) {
     fun getDisplayName(): String {
